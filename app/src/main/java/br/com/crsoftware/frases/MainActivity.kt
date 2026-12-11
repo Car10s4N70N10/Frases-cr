@@ -94,6 +94,7 @@ class MainActivity : Activity() {
         markViewed(currentTodayId)
         showTab(0)
         fetchOnline(manual = false) // baixa frases novas se tiver internet
+        CrAds.iniciar(this) // banner CR Ads acima da navegação inferior
     }
 
     // ---------- estado ----------

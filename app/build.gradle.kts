@@ -11,16 +11,16 @@ android {
         applicationId = "br.com.crsoftware.frases"
         minSdk = 26
         targetSdk = 34
-        versionCode = 2
-        versionName = "1.1"
+        versionCode = 3
+        versionName = "1.2"
     }
 
     signingConfigs {
         create("padrao") {
             storeFile = rootProject.file("keystore/frases-cr.keystore")
-            storePassword = "frasescr"
+            storePassword = System.getenv("KEYSTORE_PASSWORD") ?: ""
             keyAlias = "frases"
-            keyPassword = "frasescr"
+            keyPassword = System.getenv("KEYSTORE_PASSWORD") ?: ""
         }
     }
 

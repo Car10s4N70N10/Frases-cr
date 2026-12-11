@@ -1,4 +1,4 @@
-# Frases C.R — v1.1
+# Frases C.R — v1.2
 
 Aplicativo de frases motivacionais da C.R Software, inspirado no desenho
 "Daily Lift": tema escuro, abas Hoje / Populares / Recentes / Salvas,
@@ -9,7 +9,19 @@ no WhatsApp e em outros aplicativos.
 - Package: `br.com.crsoftware.frases`
 - Kotlin + Views tradicionais, sem bibliotecas externas
 - 36 frases embutidas no app (offline) + frases novas da internet
-- minSdk 26, targetSdk 34, versionCode 2, versionName 1.1
+- minSdk 26, targetSdk 34, versionCode 3, versionName 1.2
+
+## Novidade da v1.2 — CR Ads oficial
+
+Banner de publicidade da C.R Software (CR Ads, chave de parceiro
+`frases-cr`) em faixa própria acima da navegação inferior, sem cobrir
+o conteúdo nem a barra. Busca os anúncios ativos do painel do site
+(`https://crsoftwarenews.pages.dev/sincronizacao.json`), troca a cada
+~6 segundos, selo "PUBLICIDADE · CR ADS" e toque abre o link. Sem
+internet ou sem anúncio ativo, o banner some (sem buraco) e o app
+funciona normal. Nada mais mudou: abas, favoritas, busca online e
+compartilhar seguem iguais, e a v1.2 instala por cima da v1.1 sem
+perder as favoritas (mesma chave de assinatura).
 
 ## Novidade da v1.1 — frases da internet
 
